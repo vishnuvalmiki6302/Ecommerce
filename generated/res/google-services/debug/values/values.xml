@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gcm_defaultSenderId" translatable="false">1081177366017</string>
+    <string name="google_api_key" translatable="false">AIzaSyD0e8fcdeikyvfUmTat8g-Spze4MWgUM9A</string>
+    <string name="google_app_id" translatable="false">1:1081177366017:android:970b3cc8dfae785586ea00</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyD0e8fcdeikyvfUmTat8g-Spze4MWgUM9A</string>
+    <string name="google_storage_bucket" translatable="false">shopping-android-app-mas-cdf09.firebasestorage.app</string>
+    <string name="project_id" translatable="false">shopping-android-app-mas-cdf09</string>
+</resources>

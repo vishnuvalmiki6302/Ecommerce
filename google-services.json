@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1081177366017",
+    "project_id": "shopping-android-app-mas-cdf09",
+    "storage_bucket": "shopping-android-app-mas-cdf09.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1081177366017:android:970b3cc8dfae785586ea00",
+        "android_client_info": {
+          "package_name": "com.vishalgaur.shoppingapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD0e8fcdeikyvfUmTat8g-Spze4MWgUM9A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
